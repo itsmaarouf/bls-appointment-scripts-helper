@@ -40,13 +40,13 @@
             //########################################################################
             //############### THIS IS THE PART YOU MUST CHANGE #######################
             //########################################################################
-            var lastNames ="Last Name";
-            var firstNames ="First Name";
-            var births ="yyyy-mm-dd";//Date Of Birth
-            var passNumbers ="Passport Number";//Passport Number
-            var issueDates ="yyyy-mm-dd";//Passport Issue Date
-            var expiryDates ="yyyy-mm-dd";//Passport Expiry Date
-            var pptissuePalaces ="city name";//Passport Issue Place
+            var lastNames ="BEZZARI";
+            var firstNames ="TARIK";
+            var births ="1987-12-10";//Date Of Birth
+            var passNumbers ="LS3535401";//Passport Number
+            var issueDates ="2023-02-27";//Passport Issue Date
+            var expiryDates ="2028-02-27";//Passport Expiry Date
+            var pptissuePalaces ="AGADIR IDA OU TANANE";//Passport Issue Place
             var franN ="TG700******";
             //########################################################################
             //########################################################################
